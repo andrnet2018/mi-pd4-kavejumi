@@ -15,7 +15,8 @@ function maksaCenti(dienas, students = false) {
 }
 
 function nedelasDiena(diena, pirmaDiena = 3) {
-  return (pirmaDiena + diena - 1) % 7;
+  const atlikums = (pirmaDiena + diena - 1) % 7;
+  return (atlikums + 7) % 7;
 }
 
 function topKavetaji(maksas) {
